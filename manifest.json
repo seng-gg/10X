@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "Video Speed 10X",
+  "version": "1.0.0",
+  "description": "បង្កើនល្បឿនវីដេអូរហូតដល់ 10X",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Video Speed 10X"
+  }
+}
